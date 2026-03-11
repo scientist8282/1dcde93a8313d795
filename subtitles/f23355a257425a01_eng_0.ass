@@ -1,0 +1,384 @@
+[Script Info]
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 1920
+PlayResY: 1080
+Timer: 100.0
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,sans-serif,71,&H00FFFFFF,&H00FFFFFF,&H000F0F0F,&H000F0F0F,0,0,0,0,100,100,0,0.00,1,2,3,2,20,20,20,0
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:03.04,0:00:03.62,Default,,0,0,0,,>> ♪ I USED TO GO
+Dialogue: 0,0:00:03.71,0:00:04.29,Default,,0,0,0,,TO A HUMAN SCHOOL
+Dialogue: 0,0:00:04.38,0:00:05.50,Default,,0,0,0,,WHERE EVERYONE WAS THE SAME
+Dialogue: 0,0:00:05.59,0:00:06.77,Default,,0,0,0,,NOW I GO TO AN ANIMAL SCHOOL
+Dialogue: 0,0:00:06.87,0:00:08.28,Default,,0,0,0,,'CAUSE LYON'S MY LAST NAME
+Dialogue: 0,0:00:08.38,0:00:09.63,Default,,0,0,0,,MY GYM PARTNER'S
+Dialogue: 0,0:00:09.72,0:00:10.36,Default,,0,0,0,,A MONKEY ♪
+Dialogue: 0,0:00:10.45,0:00:11.12,Default,,0,0,0,,>> ♪ MONKEY, MONKEY, MONKEY ♪
+Dialogue: 0,0:00:11.22,0:00:12.21,Default,,0,0,0,,>> ♪ MY GYM PARTNER'S
+Dialogue: 0,0:00:12.31,0:00:12.95,Default,,0,0,0,,A MONKEY ♪
+Dialogue: 0,0:00:13.04,0:00:13.78,Default,,0,0,0,,>> ♪ MONKEY, MONKEY, MONKEY ♪
+Dialogue: 0,0:00:13.87,0:00:14.61,Default,,0,0,0,,>> ♪ BULL SHARK, PORCUPINE
+Dialogue: 0,0:00:14.71,0:00:15.19,Default,,0,0,0,,I DON'T KNOW WHAT
+Dialogue: 0,0:00:15.28,0:00:15.79,Default,,0,0,0,,GOING TO THIS SCHOOL'S
+Dialogue: 0,0:00:15.89,0:00:16.53,Default,,0,0,0,,A PAIN IN THE-- ♪
+Dialogue: 0,0:00:16.62,0:00:17.36,Default,,0,0,0,,>> ADAM!
+Dialogue: 0,0:00:17.46,0:00:18.45,Default,,0,0,0,,>> WHAT? I WAS GONNA SAY "NECK."
+Dialogue: 0,0:00:18.54,0:00:19.53,Default,,0,0,0,,>> OH. THAT'S OK, THEN.
+Dialogue: 0,0:00:19.63,0:00:20.46,Default,,0,0,0,,>> ♪ MY GYM PARTNER'S
+Dialogue: 0,0:00:20.56,0:00:21.20,Default,,0,0,0,,A MONKEY ♪
+Dialogue: 0,0:00:21.29,0:00:22.03,Default,,0,0,0,,>> ♪ MONKEY, MONKEY, MONKEY ♪
+Dialogue: 0,0:00:22.12,0:00:23.14,Default,,0,0,0,,>> ♪ MY GYM PARTNER'S
+Dialogue: 0,0:00:23.24,0:00:23.88,Default,,0,0,0,,A MONKEY ♪
+Dialogue: 0,0:00:23.98,0:00:24.65,Default,,0,0,0,,>> ♪ MONKEY, MONKEY, MONKEY ♪
+Dialogue: 0,0:00:24.74,0:00:25.89,Default,,0,0,0,,>> ♪ MY GYM PARTNER'S
+Dialogue: 0,0:00:25.99,0:00:26.63,Default,,0,0,0,,A MONKEY ♪
+Dialogue: 0,0:00:26.73,0:00:27.47,Default,,0,0,0,,>> ♪ MONKEY, MONKEY, MONKEY ♪
+Dialogue: 0,0:00:27.56,0:00:28.65,Default,,0,0,0,,>> ♪ MY GYM PARTNER'S
+Dialogue: 0,0:00:28.74,0:00:31.81,Default,,0,0,0,,A MONKEY ♪
+Dialogue: 0,0:00:31.90,0:00:33.24,Default,,0,0,0,,[CAPTIONING MADE POSSIBLE BY
+Dialogue: 0,0:00:33.34,0:00:37.22,Default,,0,0,0,,TURNER ENTERTAINMENT GROUP]
+Dialogue: 0,0:00:46.96,0:00:47.76,Default,,0,0,0,,>> COME ON, BUS.
+Dialogue: 0,0:00:47.86,0:00:48.88,Default,,0,0,0,,GET HERE BEFORE CARRIE DOES.
+Dialogue: 0,0:00:48.98,0:00:49.97,Default,,0,0,0,,GET HERE BEFORE CARRIE DOES.
+Dialogue: 0,0:00:50.06,0:00:50.86,Default,,0,0,0,,GET HERE BEFORE--
+Dialogue: 0,0:00:50.96,0:00:51.76,Default,,0,0,0,,>> CARRIE DOES?
+Dialogue: 0,0:00:51.85,0:00:52.75,Default,,0,0,0,,>> OH.
+Dialogue: 0,0:00:52.84,0:00:53.83,Default,,0,0,0,,HI, CARRIE.
+Dialogue: 0,0:00:53.93,0:00:56.74,Default,,0,0,0,,I WAS JUST WAITING FOR MY BUS.
+Dialogue: 0,0:00:56.84,0:00:58.18,Default,,0,0,0,,TO MY SCHOOL.
+Dialogue: 0,0:00:58.34,0:01:00.23,Default,,0,0,0,,MY SCHOOL BUS.
+Dialogue: 0,0:01:00.32,0:01:02.05,Default,,0,0,0,,TO MY SCHOOL.
+Dialogue: 0,0:01:02.15,0:01:03.17,Default,,0,0,0,,>> UH-HUH.
+Dialogue: 0,0:01:03.27,0:01:05.38,Default,,0,0,0,,SO AM I, WAITING FOR MY OWN BUS,
+Dialogue: 0,0:01:05.47,0:01:06.24,Default,,0,0,0,,I MEAN.
+Dialogue: 0,0:01:06.33,0:01:07.07,Default,,0,0,0,,HEH!
+Dialogue: 0,0:01:07.16,0:01:08.50,Default,,0,0,0,,SO, WHY DID YOU WANT YOUR BUS TO
+Dialogue: 0,0:01:08.60,0:01:10.07,Default,,0,0,0,,GET HERE BEFORE I DO?
+Dialogue: 0,0:01:10.17,0:01:12.09,Default,,0,0,0,,>> UH, I GUESS IT'S A LITTLE
+Dialogue: 0,0:01:12.18,0:01:13.62,Default,,0,0,0,,INTENSE AND STUFF, BUT I'M NOT
+Dialogue: 0,0:01:13.72,0:01:15.19,Default,,0,0,0,,EMBARRASSED OR ANYTHING, RIDING
+Dialogue: 0,0:01:15.29,0:01:17.24,Default,,0,0,0,,ON A BUS FULL OF ANIMALS, TO
+Dialogue: 0,0:01:17.33,0:01:19.60,Default,,0,0,0,,AN ANIMAL SCHOOL, WITH ANIMALS.
+Dialogue: 0,0:01:19.70,0:01:22.80,Default,,0,0,0,,WHY WOULD THAT BE EMBARRASSING?
+Dialogue: 0,0:01:22.89,0:01:24.17,Default,,0,0,0,,>> HOW'S EVERYTHING GOING AT
+Dialogue: 0,0:01:24.27,0:01:25.97,Default,,0,0,0,,YOUR ANIMAL SCHOOL?
+Dialogue: 0,0:01:26.06,0:01:27.05,Default,,0,0,0,,>> GREAT!
+Dialogue: 0,0:01:27.15,0:01:28.72,Default,,0,0,0,,WELL, YOU KNOW, YOU JUST GOT TO
+Dialogue: 0,0:01:28.81,0:01:30.38,Default,,0,0,0,,LOOK WHERE YOU STEP!
+Dialogue: 0,0:01:30.47,0:01:33.03,Default,,0,0,0,,[CHUCKLING NERVOUSLY]
+Dialogue: 0,0:01:33.12,0:01:35.39,Default,,0,0,0,,>> HEY, ISN'T YOUR BIRTHDAY
+Dialogue: 0,0:01:35.49,0:01:36.45,Default,,0,0,0,,COMING UP?
+Dialogue: 0,0:01:36.54,0:01:37.28,Default,,0,0,0,,>> WHOA!
+Dialogue: 0,0:01:37.37,0:01:38.52,Default,,0,0,0,,YOU REMEMBERED I WAS BORN!
+Dialogue: 0,0:01:38.62,0:01:41.43,Default,,0,0,0,,THAT IS SO COOL!
+Dialogue: 0,0:01:41.53,0:01:44.28,Default,,0,0,0,,YOU'RE SO COOL!
+Dialogue: 0,0:01:44.38,0:01:46.14,Default,,0,0,0,,>> WELL, THANKS.
+Dialogue: 0,0:01:46.23,0:01:47.13,Default,,0,0,0,,HEH.
+Dialogue: 0,0:01:47.22,0:01:48.24,Default,,0,0,0,,ACTUALLY, I JUST REMBERED THAT
+Dialogue: 0,0:01:48.34,0:01:49.84,Default,,0,0,0,,BACK IN FIRST GRADE THAT YOU HAD
+Dialogue: 0,0:01:49.94,0:01:52.59,Default,,0,0,0,,A PARTY ABOUT THIS TIME OF YEAR!
+Dialogue: 0,0:01:52.69,0:01:53.62,Default,,0,0,0,,>> THAT'S RIGHT.
+Dialogue: 0,0:01:53.71,0:01:55.05,Default,,0,0,0,,IT WAS AT PIG E. PORKER'S PIZZA
+Dialogue: 0,0:01:55.15,0:01:56.30,Default,,0,0,0,,PALACE.
+Dialogue: 0,0:01:56.40,0:01:57.17,Default,,0,0,0,,>> [GASPS]
+Dialogue: 0,0:01:57.26,0:01:58.09,Default,,0,0,0,,I LOVE PIG E. PORKER'S PIZZA
+Dialogue: 0,0:01:58.19,0:01:58.96,Default,,0,0,0,,PALACE!
+Dialogue: 0,0:01:59.05,0:01:59.85,Default,,0,0,0,,YOU INVITED EVERYONE IN THE
+Dialogue: 0,0:01:59.94,0:02:01.38,Default,,0,0,0,,CLASS, AND THE PARTY ENDED WHEN
+Dialogue: 0,0:02:01.48,0:02:03.05,Default,,0,0,0,,YOU WET YOUR PANTS AND STARTED
+Dialogue: 0,0:02:03.14,0:02:04.77,Default,,0,0,0,,CRYING.
+Dialogue: 0,0:02:04.87,0:02:08.07,Default,,0,0,0,,>> THAT PLACE IS FOR BABIES!
+Dialogue: 0,0:02:08.16,0:02:09.82,Default,,0,0,0,,>> OH, NO, REALLY, IT'S A LOT OF
+Dialogue: 0,0:02:09.92,0:02:10.75,Default,,0,0,0,,FUN!
+Dialogue: 0,0:02:10.85,0:02:12.29,Default,,0,0,0,,IF YOU HAVE A PARTY THERE, I'LL
+Dialogue: 0,0:02:12.38,0:02:13.50,Default,,0,0,0,,COME!
+Dialogue: 0,0:02:13.59,0:02:14.29,Default,,0,0,0,,>> YOU WILL?
+Dialogue: 0,0:02:14.39,0:02:15.48,Default,,0,0,0,,>> SURE.
+Dialogue: 0,0:02:15.58,0:02:16.92,Default,,0,0,0,,WHAT'S A BIRTHDAY WITHOUT A
+Dialogue: 0,0:02:17.02,0:02:18.17,Default,,0,0,0,,BIRTHDAY PARTY?
+Dialogue: 0,0:02:18.26,0:02:19.25,Default,,0,0,0,,>> WHO'S HAVING A BIRTHDAY
+Dialogue: 0,0:02:19.35,0:02:20.47,Default,,0,0,0,,PARTY?
+Dialogue: 0,0:02:20.56,0:02:21.33,Default,,0,0,0,,>> I AM.
+Dialogue: 0,0:02:21.43,0:02:22.61,Default,,0,0,0,,>> OH, IS IT GOING TO BE LIKE
+Dialogue: 0,0:02:22.71,0:02:24.44,Default,,0,0,0,,THE ONE YOU HAD IN FIRST GRADE?
+Dialogue: 0,0:02:24.53,0:02:26.26,Default,,0,0,0,,WHERE YOU WET YOUR PANTS AND
+Dialogue: 0,0:02:26.35,0:02:27.31,Default,,0,0,0,,CRIED?
+Dialogue: 0,0:02:27.40,0:02:28.81,Default,,0,0,0,,>> NO, THAT'S NOT GOING TO
+Dialogue: 0,0:02:28.91,0:02:29.87,Default,,0,0,0,,HAPPEN AGAIN.
+Dialogue: 0,0:02:29.96,0:02:30.66,Default,,0,0,0,,>> WHY?
+Dialogue: 0,0:02:30.76,0:02:31.88,Default,,0,0,0,,ARE YOU GOING TO WEAR A STUPID
+Dialogue: 0,0:02:31.98,0:02:33.00,Default,,0,0,0,,DIAPER?
+Dialogue: 0,0:02:33.09,0:02:34.69,Default,,0,0,0,,HA HA HA HA!
+Dialogue: 0,0:02:34.79,0:02:36.61,Default,,0,0,0,,WHAT OTHER STUPID STUFF ARE YOU
+Dialogue: 0,0:02:36.71,0:02:37.61,Default,,0,0,0,,GOING TO DO?
+Dialogue: 0,0:02:37.70,0:02:39.49,Default,,0,0,0,,INVITE YOUR STUPID ANIMAL
+Dialogue: 0,0:02:39.58,0:02:40.57,Default,,0,0,0,,FRIENDS?
+Dialogue: 0,0:02:40.67,0:02:41.66,Default,,0,0,0,,>> HA HA HA HA!
+Dialogue: 0,0:02:41.76,0:02:43.55,Default,,0,0,0,,>> I'M SURE THEY'LL DO SOMETHING
+Dialogue: 0,0:02:43.64,0:02:46.23,Default,,0,0,0,,TO MAKE YOU LOOK STUPID.
+Dialogue: 0,0:02:46.33,0:02:50.84,Default,,0,0,0,,>> HA HA HA HA!
+Dialogue: 0,0:02:50.93,0:02:52.59,Default,,0,0,0,,>> DON'T LISTEN TO CHAD.
+Dialogue: 0,0:02:52.69,0:02:55.54,Default,,0,0,0,,HE'S...STUPID.
+Dialogue: 0,0:02:55.63,0:02:59.31,Default,,0,0,0,,SEE YOU AT YOUR PARTY, ADAM.
+Dialogue: 0,0:02:59.41,0:03:00.85,Default,,0,0,0,,[BRAKES SCREECH]
+Dialogue: 0,0:03:00.94,0:03:02.06,Default,,0,0,0,,>> OH, NO.
+Dialogue: 0,0:03:02.15,0:03:03.24,Default,,0,0,0,,I--I CAN'T INVITE MY ANIMAL
+Dialogue: 0,0:03:03.34,0:03:04.36,Default,,0,0,0,,FRIENDS.
+Dialogue: 0,0:03:04.46,0:03:05.26,Default,,0,0,0,,THEY'RE GOING TO DO SOMETHING TO
+Dialogue: 0,0:03:05.35,0:03:07.91,Default,,0,0,0,,MAKE ME LOOK...STUPID!
+Dialogue: 0,0:03:08.00,0:03:08.96,Default,,0,0,0,,>> GOOD MORNING, ADAM!
+Dialogue: 0,0:03:09.06,0:03:10.63,Default,,0,0,0,,I GOT YOU A JUICE BOX.
+Dialogue: 0,0:03:10.72,0:03:12.10,Default,,0,0,0,,THINK FAST!
+Dialogue: 0,0:03:12.19,0:03:14.68,Default,,0,0,0,,[ELEPHANT TRUMPETS]
+Dialogue: 0,0:03:14.78,0:03:16.54,Default,,0,0,0,,HEY, ADAM, YOU MIGHT WANT TO
+Dialogue: 0,0:03:16.64,0:03:17.79,Default,,0,0,0,,CHANGE THOSE PANTS.
+Dialogue: 0,0:03:17.88,0:03:22.35,Default,,0,0,0,,YOU LOOK KIND OF...STUPID.
+Dialogue: 0,0:03:22.45,0:03:23.60,Default,,0,0,0,,[SCHOOL BELL RINGS]
+Dialogue: 0,0:03:23.70,0:03:24.66,Default,,0,0,0,,>> ALL RIGHT, CLASS.
+Dialogue: 0,0:03:24.76,0:03:26.36,Default,,0,0,0,,NOW, PAY CLOSE ATTENTION.
+Dialogue: 0,0:03:26.45,0:03:27.73,Default,,0,0,0,,THROUGHOUT THE WORLD, THERE ARE
+Dialogue: 0,0:03:27.82,0:03:29.16,Default,,0,0,0,,DIFFERENT METHODS OF GREETING
+Dialogue: 0,0:03:29.26,0:03:30.12,Default,,0,0,0,,ONE ANOTHER.
+Dialogue: 0,0:03:30.22,0:03:32.27,Default,,0,0,0,,OF COURSE, IN THE ANIMAL
+Dialogue: 0,0:03:32.36,0:03:33.83,Default,,0,0,0,,KINGDOM, WE PREFER A MORE
+Dialogue: 0,0:03:33.93,0:03:36.52,Default,,0,0,0,,NATURAL TECHNIQUE.
+Dialogue: 0,0:03:40.23,0:03:41.96,Default,,0,0,0,,SNIFFING IS COMMONLY USED
+Dialogue: 0,0:03:42.05,0:03:43.20,Default,,0,0,0,,THROUGHOUT NATURE TO GREET ONE
+Dialogue: 0,0:03:43.30,0:03:45.60,Default,,0,0,0,,ANOTHER.
+Dialogue: 0,0:03:45.70,0:03:48.00,Default,,0,0,0,,AS AN EXERCISE, I'D LIKE
+Dialogue: 0,0:03:48.09,0:03:50.01,Default,,0,0,0,,EVERYONE TO LEAN OVER AND GIVE
+Dialogue: 0,0:03:50.11,0:03:51.42,Default,,0,0,0,,THEIR NEIGHBOR A GREAT BIG
+Dialogue: 0,0:03:51.51,0:03:53.81,Default,,0,0,0,,"HOW DO YOU DO?" SNIFF.
+Dialogue: 0,0:03:53.91,0:03:56.69,Default,,0,0,0,,>> DONE!
+Dialogue: 0,0:03:56.79,0:03:59.03,Default,,0,0,0,,DONE...SNIFFING, I MEAN.
+Dialogue: 0,0:03:59.12,0:04:00.11,Default,,0,0,0,,[SNIFFS]
+Dialogue: 0,0:04:00.21,0:04:01.17,Default,,0,0,0,,MMM!
+Dialogue: 0,0:04:01.26,0:04:04.65,Default,,0,0,0,,ARMA-DELICIOUS!
+Dialogue: 0,0:04:04.75,0:04:05.97,Default,,0,0,0,,I'LL JUST PUT THESE INVITATIONS
+Dialogue: 0,0:04:06.06,0:04:07.21,Default,,0,0,0,,IN MY LOCKER AND MAIL THEM OUT
+Dialogue: 0,0:04:07.31,0:04:11.08,Default,,0,0,0,,RIGHT AFTER SCHOOL.
+Dialogue: 0,0:04:11.17,0:04:13.54,Default,,0,0,0,,>> [CHATTERING]
+Dialogue: 0,0:04:13.63,0:04:15.29,Default,,0,0,0,,HELLO!
+Dialogue: 0,0:04:15.39,0:04:18.20,Default,,0,0,0,,FAN MAIL FROM SOME FLOUNDER?
+Dialogue: 0,0:04:18.30,0:04:19.71,Default,,0,0,0,,"PLEASE COME TO MY BIRTHDAY
+Dialogue: 0,0:04:19.80,0:04:20.66,Default,,0,0,0,,PARTY!
+Dialogue: 0,0:04:20.76,0:04:22.74,Default,,0,0,0,,SINCERELY, ADAM LYON."
+Dialogue: 0,0:04:22.84,0:04:24.76,Default,,0,0,0,,WELL, ISN'T THAT SOMETHING?
+Dialogue: 0,0:04:24.86,0:04:26.08,Default,,0,0,0,,I GOT THE BEST FRIEND IN THE
+Dialogue: 0,0:04:26.17,0:04:27.64,Default,,0,0,0,,WHOLE WORLD.
+Dialogue: 0,0:04:27.73,0:04:28.59,Default,,0,0,0,,JUST LOOK AT HOW HE TRIES TO
+Dialogue: 0,0:04:28.69,0:04:30.07,Default,,0,0,0,,INCLUDE ME IN HIS BIZARRE HUMAN
+Dialogue: 0,0:04:30.16,0:04:31.09,Default,,0,0,0,,RITUALS.
+Dialogue: 0,0:04:31.18,0:04:32.08,Default,,0,0,0,,>> WHAT YOU GOT THERE, JAKE?
+Dialogue: 0,0:04:32.18,0:04:33.33,Default,,0,0,0,,>> OH, NOTHING.
+Dialogue: 0,0:04:33.42,0:04:35.15,Default,,0,0,0,,JUST AN INVITATION TO ADAM'S
+Dialogue: 0,0:04:35.24,0:04:36.74,Default,,0,0,0,,BIRTHDAY PARTY.
+Dialogue: 0,0:04:36.84,0:04:37.90,Default,,0,0,0,,>> WHAT?
+Dialogue: 0,0:04:37.99,0:04:40.07,Default,,0,0,0,,>> IT'S A "ONE YEAR CLOSER TO
+Dialogue: 0,0:04:40.17,0:04:41.42,Default,,0,0,0,,EXTINCTION" KIND OF THING.
+Dialogue: 0,0:04:41.51,0:04:42.82,Default,,0,0,0,,>> OH, WE WANT TO COME!
+Dialogue: 0,0:04:42.92,0:04:44.68,Default,,0,0,0,,>> WELL, I'M NOT REALLY SURE HOW
+Dialogue: 0,0:04:44.77,0:04:46.56,Default,,0,0,0,,THIS BIRTHDAY PARTY STUFF WORKS,
+Dialogue: 0,0:04:46.66,0:04:48.45,Default,,0,0,0,,BUT I'M GUESSING SINCE HE LEFT
+Dialogue: 0,0:04:48.61,0:04:50.05,Default,,0,0,0,,THIS ON THE FLOOR FOR ANYONE TO
+Dialogue: 0,0:04:50.14,0:04:52.86,Default,,0,0,0,,FIND, WE'RE ALL INVITED!
+Dialogue: 0,0:04:52.96,0:04:54.37,Default,,0,0,0,,>> MAKES SENSE TO ME, MAN.
+Dialogue: 0,0:04:54.46,0:04:55.55,Default,,0,0,0,,>> I WONDER WHAT KIND OF THINGS
+Dialogue: 0,0:04:55.64,0:04:56.76,Default,,0,0,0,,HUMANS DO AT THESE BIRTHDAY
+Dialogue: 0,0:04:56.86,0:04:57.85,Default,,0,0,0,,PARTIES.
+Dialogue: 0,0:04:57.94,0:04:59.44,Default,,0,0,0,,AS YOU KNOW, THEY'RE A LITTLE
+Dialogue: 0,0:04:59.54,0:05:00.56,Default,,0,0,0,,LOCO.
+Dialogue: 0,0:05:00.66,0:05:01.84,Default,,0,0,0,,>> IT'S MY UNDERSTANDING THAT
+Dialogue: 0,0:05:01.94,0:05:02.90,Default,,0,0,0,,THERE ARE HEART-STOPPING
+Dialogue: 0,0:05:02.99,0:05:04.17,Default,,0,0,0,,SURPRISES INVOLVED.
+Dialogue: 0,0:05:04.27,0:05:05.68,Default,,0,0,0,,AT SOME POINT, WE'LL BE EXPECTED
+Dialogue: 0,0:05:05.77,0:05:07.66,Default,,0,0,0,,TO LEAP OUT AND SURPRISE ADAM TO
+Dialogue: 0,0:05:07.76,0:05:08.94,Default,,0,0,0,,THE POINT OF COLLAPSE.
+Dialogue: 0,0:05:09.04,0:05:12.78,Default,,0,0,0,,>> MIRA, I TOLD YOU--LOCO!
+Dialogue: 0,0:05:16.32,0:05:17.98,Default,,0,0,0,,[VIDEO GAME LASERS ZAPPING]
+Dialogue: 0,0:05:18.08,0:05:19.42,Default,,0,0,0,,[DONKEY BRAYING]
+Dialogue: 0,0:05:19.52,0:05:21.41,Default,,0,0,0,,[BANJO PLAYING]
+Dialogue: 0,0:05:21.50,0:05:22.91,Default,,0,0,0,,>> ARE YOU HAVING FUN AT MY
+Dialogue: 0,0:05:23.01,0:05:24.26,Default,,0,0,0,,BIRTHDAY PARTY, CARRIE?
+Dialogue: 0,0:05:24.35,0:05:25.37,Default,,0,0,0,,>> YEAH!
+Dialogue: 0,0:05:25.47,0:05:26.91,Default,,0,0,0,,I LOVE THE INSANITY OF THIS
+Dialogue: 0,0:05:27.00,0:05:27.90,Default,,0,0,0,,PLACE.
+Dialogue: 0,0:05:27.99,0:05:29.05,Default,,0,0,0,,IT'S LIKE BEING INSIDE OF A
+Dialogue: 0,0:05:29.14,0:05:31.47,Default,,0,0,0,,KALEIDOSCOPE THAT'S ON FIRE.
+Dialogue: 0,0:05:31.57,0:05:32.85,Default,,0,0,0,,>> YEAH.
+Dialogue: 0,0:05:32.95,0:05:34.01,Default,,0,0,0,,I--I WAS JUST THINKING THAT
+Dialogue: 0,0:05:34.10,0:05:35.19,Default,,0,0,0,,MYSELF.
+Dialogue: 0,0:05:35.28,0:05:37.01,Default,,0,0,0,,>> SO, WHERE ARE YOUR PARENTS?
+Dialogue: 0,0:05:37.10,0:05:38.51,Default,,0,0,0,,>> MY MOM HAD TO WORK, AND MY
+Dialogue: 0,0:05:38.61,0:05:39.57,Default,,0,0,0,,DAD'S OVER THERE.
+Dialogue: 0,0:05:39.66,0:05:40.43,Default,,0,0,0,,>> HA HA!
+Dialogue: 0,0:05:40.52,0:05:41.16,Default,,0,0,0,,BALLS!
+Dialogue: 0,0:05:41.26,0:05:41.90,Default,,0,0,0,,HA HA!
+Dialogue: 0,0:05:41.99,0:05:42.66,Default,,0,0,0,,BALLIE BALL BALLS!
+Dialogue: 0,0:05:42.76,0:05:43.30,Default,,0,0,0,,HA HA!
+Dialogue: 0,0:05:43.40,0:05:44.10,Default,,0,0,0,,WOO HOO!
+Dialogue: 0,0:05:44.20,0:05:44.97,Default,,0,0,0,,HA HA HA HA HA HA!
+Dialogue: 0,0:05:45.06,0:05:46.88,Default,,0,0,0,,>> I'M GOING TO GO GET SOME GAME
+Dialogue: 0,0:05:46.98,0:05:47.78,Default,,0,0,0,,TOKENS.
+Dialogue: 0,0:05:47.88,0:05:48.94,Default,,0,0,0,,DO YOU WANT ANYTHING?
+Dialogue: 0,0:05:49.03,0:05:50.05,Default,,0,0,0,,>> NO, THANKS.
+Dialogue: 0,0:05:50.15,0:05:51.43,Default,,0,0,0,,HAVE YOU SEEN CHAD?
+Dialogue: 0,0:05:51.52,0:05:52.35,Default,,0,0,0,,>> I THINK HE'S OVER THERE
+Dialogue: 0,0:05:52.45,0:05:55.23,Default,,0,0,0,,SOMEWHERE.
+Dialogue: 0,0:05:55.33,0:05:56.99,Default,,0,0,0,,>> HAPPY BIRTHDAY, ADAM.
+Dialogue: 0,0:05:57.08,0:05:58.77,Default,,0,0,0,,>> THANKS, GUYS.
+Dialogue: 0,0:05:58.87,0:06:00.25,Default,,0,0,0,,>> SURPRISE!
+Dialogue: 0,0:06:00.34,0:06:01.27,Default,,0,0,0,,>> AAAH!
+Dialogue: 0,0:06:01.37,0:06:03.29,Default,,0,0,0,,WHAT ARE YOU GUYS DOING HERE?
+Dialogue: 0,0:06:03.38,0:06:06.74,Default,,0,0,0,,[VIDEO GAME LASERS ZAPPING]
+Dialogue: 0,0:06:06.83,0:06:08.49,Default,,0,0,0,,NEVER MIND!
+Dialogue: 0,0:06:08.59,0:06:09.93,Default,,0,0,0,,GO, GO, GO!
+Dialogue: 0,0:06:10.03,0:06:11.09,Default,,0,0,0,,>> IS THIS A BIRTHDAY PARTY
+Dialogue: 0,0:06:11.18,0:06:11.95,Default,,0,0,0,,THING?
+Dialogue: 0,0:06:12.04,0:06:13.26,Default,,0,0,0,,>> UH, YEAH!
+Dialogue: 0,0:06:13.35,0:06:15.01,Default,,0,0,0,,IT'S CALLED "STUFF THE ANIMALS
+Dialogue: 0,0:06:15.11,0:06:19.59,Default,,0,0,0,,IN A BROOM CLOSET."
+Dialogue: 0,0:06:19.68,0:06:23.20,Default,,0,0,0,,>> [GASPS]
+Dialogue: 0,0:06:23.30,0:06:26.82,Default,,0,0,0,,AAAH!
+Dialogue: 0,0:06:26.91,0:06:27.93,Default,,0,0,0,,>> I LIKE THAT GAME!
+Dialogue: 0,0:06:28.03,0:06:29.12,Default,,0,0,0,,AGAIN, AGAIN, AGAIN!
+Dialogue: 0,0:06:29.21,0:06:30.04,Default,,0,0,0,,>> NO, NO, NO.
+Dialogue: 0,0:06:30.14,0:06:31.01,Default,,0,0,0,,WE'VE GOT TO STAY IN HERE.
+Dialogue: 0,0:06:31.10,0:06:33.08,Default,,0,0,0,,THIS IS THE...PARTY ROOM.
+Dialogue: 0,0:06:33.18,0:06:34.04,Default,,0,0,0,,>> IT IS?
+Dialogue: 0,0:06:34.13,0:06:35.41,Default,,0,0,0,,>> UH, YEAH.
+Dialogue: 0,0:06:35.51,0:06:38.07,Default,,0,0,0,,>> I LOVE THE PARTY ROOM!
+Dialogue: 0,0:06:38.16,0:06:39.15,Default,,0,0,0,,LOOK AT ALL THIS COOL STUFF WE
+Dialogue: 0,0:06:39.25,0:06:40.18,Default,,0,0,0,,CAN PLAY WITH!
+Dialogue: 0,0:06:40.27,0:06:42.03,Default,,0,0,0,,WHAT SHALL WE DO FIRST?
+Dialogue: 0,0:06:42.13,0:06:43.57,Default,,0,0,0,,>> WHY DON'T YOU START OFF WITH
+Dialogue: 0,0:06:43.72,0:06:45.06,Default,,0,0,0,,A ROUND OF WONDER DARTS?
+Dialogue: 0,0:06:45.16,0:06:46.25,Default,,0,0,0,,>> SUH-WEET!
+Dialogue: 0,0:06:46.35,0:06:47.09,Default,,0,0,0,,ME FIRST!
+Dialogue: 0,0:06:47.18,0:06:49.20,Default,,0,0,0,,>> WHOO WHOO!
+Dialogue: 0,0:06:49.29,0:06:50.41,Default,,0,0,0,,[CRASH]
+Dialogue: 0,0:06:50.50,0:06:51.78,Default,,0,0,0,,>> YOU GUYS HAVE FUN.
+Dialogue: 0,0:06:51.88,0:06:53.48,Default,,0,0,0,,I'LL BE RIGHT BACK.
+Dialogue: 0,0:06:53.57,0:06:54.37,Default,,0,0,0,,>> TIME FOR SOME OF THOSE
+Dialogue: 0,0:06:54.47,0:06:55.97,Default,,0,0,0,,HEART-STOPPING SURPRISES WINDSOR
+Dialogue: 0,0:06:56.06,0:06:58.17,Default,,0,0,0,,WAS YAKKING ABOUT.
+Dialogue: 0,0:06:58.27,0:07:00.32,Default,,0,0,0,,>> HOW'S IT GOING, CHAD?
+Dialogue: 0,0:07:00.41,0:07:02.30,Default,,0,0,0,,>> YOUR PARTY IS SURPRISINGLY
+Dialogue: 0,0:07:02.39,0:07:04.08,Default,,0,0,0,,UNSTUPID, LYON.
+Dialogue: 0,0:07:04.18,0:07:06.19,Default,,0,0,0,,DON'T PUSH IT.
+Dialogue: 0,0:07:10.61,0:07:12.46,Default,,0,0,0,,>> AAAH!
+Dialogue: 0,0:07:12.56,0:07:13.87,Default,,0,0,0,,[THUD]
+Dialogue: 0,0:07:13.97,0:07:15.70,Default,,0,0,0,,>> [CHORTLING]
+Dialogue: 0,0:07:15.79,0:07:16.81,Default,,0,0,0,,HA HA HA!
+Dialogue: 0,0:07:16.91,0:07:18.64,Default,,0,0,0,,AHHH!
+Dialogue: 0,0:07:18.73,0:07:21.13,Default,,0,0,0,,>> STUPID GAME!
+Dialogue: 0,0:07:21.22,0:07:23.20,Default,,0,0,0,,>> DID I SURPRISE YOU, ADAM?
+Dialogue: 0,0:07:23.30,0:07:24.26,Default,,0,0,0,,>> YES.
+Dialogue: 0,0:07:24.36,0:07:26.89,Default,,0,0,0,,>> AWESOME.
+Dialogue: 0,0:07:26.98,0:07:28.87,Default,,0,0,0,,IS THIS ANOTHER FUN PARTY GAME?
+Dialogue: 0,0:07:28.96,0:07:29.98,Default,,0,0,0,,>> YEAH.
+Dialogue: 0,0:07:30.08,0:07:31.78,Default,,0,0,0,,IT'S CALLED "DRAG THE MONKEY
+Dialogue: 0,0:07:31.87,0:07:33.21,Default,,0,0,0,,BACK TO THE CLOSET."
+Dialogue: 0,0:07:33.31,0:07:34.85,Default,,0,0,0,,>> WOW, YOU'RE REALLY GOOD
+Dialogue: 0,0:07:34.94,0:07:35.77,Default,,0,0,0,,AT THIS ONE.
+Dialogue: 0,0:07:35.86,0:07:37.71,Default,,0,0,0,,>> HEY, DUDE, WE'RE JUST ABOUT
+Dialogue: 0,0:07:37.81,0:07:39.06,Default,,0,0,0,,TO LAUNCH INTO A ROUND OF MOP
+Dialogue: 0,0:07:39.16,0:07:40.28,Default,,0,0,0,,BUCKET BUMPER CARS.
+Dialogue: 0,0:07:40.37,0:07:41.33,Default,,0,0,0,,ARE YOU IN OR WHAT?
+Dialogue: 0,0:07:41.49,0:07:42.80,Default,,0,0,0,,>> UH, GO AHEAD AND START
+Dialogue: 0,0:07:42.90,0:07:43.80,Default,,0,0,0,,WITHOUT ME.
+Dialogue: 0,0:07:43.89,0:07:45.01,Default,,0,0,0,,I'LL BE RIGHT BACK.
+Dialogue: 0,0:07:45.10,0:07:48.46,Default,,0,0,0,,[CRASH]
+Dialogue: 0,0:07:48.55,0:07:52.77,Default,,0,0,0,,>> AAAH!
+Dialogue: 0,0:07:52.87,0:07:54.53,Default,,0,0,0,,>> MAN, I'M KILLING AT THIS
+Dialogue: 0,0:07:54.63,0:07:55.35,Default,,0,0,0,,GAME.
+Dialogue: 0,0:07:59.58,0:08:01.28,Default,,0,0,0,,>> ADAM SEEMS TO BE EXPERIENCING
+Dialogue: 0,0:08:01.37,0:08:02.91,Default,,0,0,0,,A MULTITUDE OF SURPRISES AT HIS
+Dialogue: 0,0:08:03.00,0:08:04.57,Default,,0,0,0,,CELEBRATION.
+Dialogue: 0,0:08:04.67,0:08:05.82,Default,,0,0,0,,>> AAAH!
+Dialogue: 0,0:08:10.77,0:08:13.55,Default,,0,0,0,,>> AAAH!
+Dialogue: 0,0:08:13.65,0:08:15.31,Default,,0,0,0,,>> AAAH!
+Dialogue: 0,0:08:15.41,0:08:16.40,Default,,0,0,0,,[BANJO PLAYING]
+Dialogue: 0,0:08:16.50,0:08:17.72,Default,,0,0,0,,>> THAT ANIMATRONIC IS REALLY
+Dialogue: 0,0:08:17.81,0:08:19.34,Default,,0,0,0,,LIFELIKE.
+Dialogue: 0,0:08:19.44,0:08:21.14,Default,,0,0,0,,>> EEE!
+Dialogue: 0,0:08:21.23,0:08:23.63,Default,,0,0,0,,HEY, IS THAT TRUFFLES DUVALL?
+Dialogue: 0,0:08:23.72,0:08:24.36,Default,,0,0,0,,>> WHAT?
+Dialogue: 0,0:08:24.46,0:08:25.32,Default,,0,0,0,,WHERE?
+Dialogue: 0,0:08:32.83,0:08:36.83,Default,,0,0,0,,>> WHEE!
+Dialogue: 0,0:08:36.92,0:08:41.43,Default,,0,0,0,,>> I'LL TAKE...THAT ONE.
+Dialogue: 0,0:08:41.53,0:08:42.54,Default,,0,0,0,,THANKS.
+Dialogue: 0,0:08:48.21,0:08:51.79,Default,,0,0,0,,[BANJO PLAYING]
+Dialogue: 0,0:08:51.88,0:08:53.03,Default,,0,0,0,,>> AAAH!
+Dialogue: 0,0:09:04.19,0:09:07.10,Default,,0,0,0,,>> AAAH!
+Dialogue: 0,0:09:07.20,0:09:07.78,Default,,0,0,0,,EEE!
+Dialogue: 0,0:09:13.14,0:09:16.53,Default,,0,0,0,,AAAH!
+Dialogue: 0,0:09:16.63,0:09:19.06,Default,,0,0,0,,EEE!
+Dialogue: 0,0:09:19.15,0:09:21.55,Default,,0,0,0,,[BANJO PLAYING]
+Dialogue: 0,0:09:21.65,0:09:22.87,Default,,0,0,0,,AAAH!
+Dialogue: 0,0:09:22.96,0:09:26.45,Default,,0,0,0,,AAAH!
+Dialogue: 0,0:09:26.54,0:09:27.82,Default,,0,0,0,,[DOOR SLAMS]
+Dialogue: 0,0:09:27.91,0:09:29.48,Default,,0,0,0,,[BANJO PLAYING]
+Dialogue: 0,0:09:29.57,0:09:31.14,Default,,0,0,0,,[PANTING]
+Dialogue: 0,0:09:31.24,0:09:32.52,Default,,0,0,0,,>> GEE, ADAM, YOU LOOK BEAT.
+Dialogue: 0,0:09:32.61,0:09:33.79,Default,,0,0,0,,HERE, HAVE A DRINK.
+Dialogue: 0,0:09:33.89,0:09:35.11,Default,,0,0,0,,>> THANKS.
+Dialogue: 0,0:09:35.20,0:09:36.93,Default,,0,0,0,,>> SURPRISE!
+Dialogue: 0,0:09:41.72,0:09:43.70,Default,,0,0,0,,>> HEY, LOOK AT THE DORK.
+Dialogue: 0,0:09:43.80,0:09:46.61,Default,,0,0,0,,HE WET HIS PANTS, JUST LIKE IN
+Dialogue: 0,0:09:46.71,0:09:49.01,Default,,0,0,0,,THE FIRST GRADE.
+Dialogue: 0,0:09:55.63,0:09:57.55,Default,,0,0,0,,>> [CRYING]
+Dialogue: 0,0:09:57.64,0:09:59.18,Default,,0,0,0,,>> AND CRYING JUST LIKE IN FIRST
+Dialogue: 0,0:09:59.27,0:10:01.09,Default,,0,0,0,,GRADE, TOO.
+Dialogue: 0,0:10:01.19,0:10:02.66,Default,,0,0,0,,>> GET LOST, CHAD!
+Dialogue: 0,0:10:02.76,0:10:04.20,Default,,0,0,0,,>> NO PROBLEM.
+Dialogue: 0,0:10:04.29,0:10:05.41,Default,,0,0,0,,LET'S GO!
+Dialogue: 0,0:10:05.51,0:10:07.88,Default,,0,0,0,,HIS PARTY'S STUPID ANYWAY.
+Dialogue: 0,0:10:07.97,0:10:09.57,Default,,0,0,0,,>> HEY, IS CRYING LIKE A BABY
+Dialogue: 0,0:10:09.66,0:10:10.65,Default,,0,0,0,,USUALLY A PART OF THESE HUMAN
+Dialogue: 0,0:10:10.75,0:10:11.68,Default,,0,0,0,,BIRTHDAY PARTIES?
+Dialogue: 0,0:10:11.77,0:10:13.40,Default,,0,0,0,,>> NOT REALLY.
+Dialogue: 0,0:10:13.50,0:10:14.33,Default,,0,0,0,,>> OH.
+Dialogue: 0,0:10:14.42,0:10:15.22,Default,,0,0,0,,SORRY, ADAM.
+Dialogue: 0,0:10:15.32,0:10:16.86,Default,,0,0,0,,>> NO, I'M THE ONE THAT SHOULD
+Dialogue: 0,0:10:16.95,0:10:17.88,Default,,0,0,0,,BE SORRY.
+Dialogue: 0,0:10:17.97,0:10:19.47,Default,,0,0,0,,HERE I AM, SPENDING ALL MY TIME
+Dialogue: 0,0:10:19.57,0:10:21.75,Default,,0,0,0,,TRYING TO IMPRESS CHAD THE JERK,
+Dialogue: 0,0:10:21.84,0:10:23.18,Default,,0,0,0,,AND YOU GUYS ARE STUCK IN THE
+Dialogue: 0,0:10:23.28,0:10:24.40,Default,,0,0,0,,BROOM CLOSET.
+Dialogue: 0,0:10:24.50,0:10:26.61,Default,,0,0,0,,I RUINED THE PARTY FOR EVERYONE.
+Dialogue: 0,0:10:26.70,0:10:27.82,Default,,0,0,0,,>> ARE YOU KIDDING?
+Dialogue: 0,0:10:27.92,0:10:29.30,Default,,0,0,0,,THIS IS THE BEST PARTY EVER!
+Dialogue: 0,0:10:29.39,0:10:31.15,Default,,0,0,0,,>> OH, YEAH.
+Dialogue: 0,0:10:31.24,0:10:31.94,Default,,0,0,0,,>> IT'S SO MUCH FUN.
+Dialogue: 0,0:10:32.04,0:10:32.90,Default,,0,0,0,,>> I LOVED IT.
+Dialogue: 0,0:10:33.00,0:10:33.99,Default,,0,0,0,,>> THIS IS THE MOST FUN I'VE
+Dialogue: 0,0:10:34.09,0:10:34.76,Default,,0,0,0,,EVER HAD IN MY LIFE.
+Dialogue: 0,0:10:34.85,0:10:35.87,Default,,0,0,0,,>> BOY, YOU HUMANS REALLY KNOW
+Dialogue: 0,0:10:35.97,0:10:37.12,Default,,0,0,0,,HOW TO CELEBRATE IMPENDING
+Dialogue: 0,0:10:37.22,0:10:38.40,Default,,0,0,0,,PHYSICAL DECLINE!
+Dialogue: 0,0:10:38.50,0:10:39.84,Default,,0,0,0,,NOW, COME ON, YOU TWO.
+Dialogue: 0,0:10:39.94,0:10:42.59,Default,,0,0,0,,NO MORE MOPEY FACES.
+Dialogue: 0,0:10:42.68,0:10:43.96,Default,,0,0,0,,WE'RE JUST ABOUT TO START
+Dialogue: 0,0:10:44.06,0:10:45.21,Default,,0,0,0,,ANOTHER ROUND OF SPONGE MOP
+Dialogue: 0,0:10:45.31,0:10:46.17,Default,,0,0,0,,LIMBO!
+Dialogue: 0,0:10:50.26,0:10:52.15,Default,,0,0,0,,[BANJO PLAYING]
+Dialogue: 0,0:10:52.24,0:10:54.57,Default,,0,0,0,,[POP]
+Dialogue: 0,0:10:54.67,0:10:55.98,Default,,0,0,0,,>> COME ON, JAKE!
+Dialogue: 0,0:10:56.08,0:11:00.24,Default,,0,0,0,,HOW LOW CAN YOU GO?
+Dialogue: 0,0:11:00.33,0:11:01.55,Default,,0,0,0,,[CAPTIONING MADE POSSIBLE BY
+Dialogue: 0,0:11:01.64,0:11:04.61,Default,,0,0,0,,TURNER ENTERTAINMENT GROUP]
+Dialogue: 0,0:11:04.71,0:11:08.83,Default,,0,0,0,,>> [MUTTERING]
+Dialogue: 0,0:11:08.93,0:11:10.05,Default,,0,0,0,,[CAPTIONED BY THE NATIONAL
+Dialogue: 0,0:11:10.15,0:11:11.01,Default,,0,0,0,,CAPTIONING INSTITUTE
+Dialogue: 0,0:11:11.10,0:11:13.83,Default,,0,0,0,,--www.ncicap.org--]
+Dialogue: 0,0:11:19.00,0:11:22.36,Default,,0,0,0,,[GAGGING]
+Dialogue: 0,0:11:22.45,0:11:24.43,Default,,0,0,0,,[COUGHS]
+Dialogue: 0,0:11:24.53,0:11:27.28,Default,,0,0,0,,[SNORTING]
+Dialogue: 0,0:11:27.38,0:11:28.85,Default,,0,0,0,,AHHH!
+Dialogue: 0,0:11:28.94,0:11:29.90,Default,,0,0,0,,>> [CHATTERING]
